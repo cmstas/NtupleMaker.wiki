@@ -1,5 +1,6 @@
 ## How to get started
 
+export SCRAM_ARCH=slc5_amd64_gcc481  
 cmsrel CMSSW_7_0_0_pre12  
 cd CMSSW_7_0_0_pre12/src  
 cmsenv  
