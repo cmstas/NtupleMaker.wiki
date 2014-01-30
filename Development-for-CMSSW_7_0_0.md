@@ -29,4 +29,4 @@ git add filename
 git commit -m "your commit message"  
 git push origin 7_0_0_dev  
 
-You can find more info about using git [here.](http://www.t2.ucsd.edu/tastwiki/bin/view/CMS/GitHubInstructions)
+You can find more info about using git [here](http://www.t2.ucsd.edu/tastwiki/bin/view/CMS/GitHubInstructions).
