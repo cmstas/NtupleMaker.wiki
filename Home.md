@@ -1,4 +1,4 @@
-[Git Instructions on TAS Twiki](http://www.t2.ucsd.edu/tastwiki/bin/view/CMS/GitHubInstructions)
+[git Instructions on TAS Twiki](http://www.t2.ucsd.edu/tastwiki/bin/view/CMS/GitHubInstructions)
 
 [[Development for CMSSW_7_0_0]]
 
