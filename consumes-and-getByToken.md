@@ -89,7 +89,7 @@ TrkToVtxAssMaker.cc
 ElToJetAssMaker.cc          
 JPTMaker.cc                 
 PFElectronMaker.cc             
-VertexMaker.cc
+VertexMaker.cc  
 ElToMITConvAssMaker.cc      
 JetCollectionPruner.cc      
 PFJetMaker.cc                  
