@@ -53,7 +53,7 @@ TheFilter.cc
 DilepGenFilter.cc           
 HypDilepMaker.cc            
 MuToJetAssMaker.cc             
-TrackIsolationMaker.cc
+TrackIsolationMaker.cc  
 EEBadRecovMaker.cc          
 HypDilepPruner.cc           
 MuToPFMuAssMaker.cc            
@@ -77,7 +77,7 @@ TrkJetMaker.cc
 ElCaloIsoMaker.cc           
 HypTrilepMaker.cc           
 PFCandidateMaker.cc            
-TrkMETMaker.cc
+TrkMETMaker.cc  
 ElESIsoMaker.cc             
 InterestingRecHitMaker.cc   
 PFClusterMaker.cc              
