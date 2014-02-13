@@ -73,8 +73,7 @@ TriggerFilter.cc
 EcalRecHitMaker.cc          
 HypQuadlepMaker.cc          
 PDFInfoMaker.cc                
-TrkJetMaker.cc  
-ElCaloIsoMaker.cc           
+TrkJetMaker.cc        
 HypTrilepMaker.cc           
 PFCandidateMaker.cc            
 TrkMETMaker.cc  
