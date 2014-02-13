@@ -104,10 +104,10 @@ PFMuToMuAssMaker.cc
 simpleDRfilter.cc  
 ElUtilities.cc              
 JetToElAssMaker.cc          
-PFMuonMaker.cc 
+PFMuonMaker.cc  
 ElectronIsolationMaker.cc   
 JetToMuAssMaker.cc          
-PFTauMaker.cc 
+PFTauMaker.cc  
 ElectronMaker.cc            
 JetUtilities.cc             
 PUSummaryInfoMaker.cc
