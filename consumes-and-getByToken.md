@@ -84,8 +84,7 @@ TrkMuonFilter.cc
 ElTkJuraIsoMaker.cc         
 IsolationUtilities.cc       
 PFElToElAssMaker.cc            
-TrkToVtxAssMaker.cc  
-ElToJetAssMaker.cc          
+TrkToVtxAssMaker.cc      
 JPTMaker.cc                 
 PFElectronMaker.cc             
 VertexMaker.cc  
