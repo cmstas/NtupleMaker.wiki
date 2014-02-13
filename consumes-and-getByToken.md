@@ -6,9 +6,18 @@ For more information on the new API see these [slides]
 (https://indico.cern.ch/getFile.py/access?contribId=4&sessionId=1&resId=0&materialId=slides&confId=254366).  
 
 The following packages still need to be done:  
-ASkimFilter.cc              ElectronMissHit39XMaker.cc  L1Maker.cc                     PhotonMaker.cc
-BCMaker.cc                  EnergyDensityMaker.cc       LepGenFilter.cc                PhotonMaker.cc_momsdiff
-BTagMaker.cc                EventMaker.cc               LuminosityMaker.cc             PixelDigiMaker.cc
+ASkimFilter.cc              
+ElectronMissHit39XMaker.cc  
+L1Maker.cc                     
+PhotonMaker.cc
+BCMaker.cc                  
+EnergyDensityMaker.cc       
+LepGenFilter.cc                
+PhotonMaker.cc_momsdiff
+BTagMaker.cc                
+EventMaker.cc               
+LuminosityMaker.cc             
+PixelDigiMaker.cc
 BeamHaloMaker.cc            EventSelectionMaker.cc      MCUtilities.cc                 RECOErrorLogMaker.cc
 BeamSpotMaker.cc            FastJetMaker.cc             METMaker.cc                    RecoConversionMaker.cc
 CaloTauMaker.cc             FlavorHistoryMaker.cc       MITConversionMaker.cc          SCMaker.cc
