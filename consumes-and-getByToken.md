@@ -101,8 +101,7 @@ ZZFilter.cc
 ElToPFElAssMaker.cc         
 JetMaker.cc                 
 PFMuToMuAssMaker.cc            
-simpleDRfilter.cc  
-ElUtilities.cc              
+simpleDRfilter.cc           
 JetToElAssMaker.cc          
 PFMuonMaker.cc   
 JetToMuAssMaker.cc          
