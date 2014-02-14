@@ -7,8 +7,7 @@ This [commit](https://github.com/cmstas/NtupleMaker/commit/e353bb2a6af4ec12083ad
 For more information on the new API see these [slides]
 (https://indico.cern.ch/getFile.py/access?contribId=4&sessionId=1&resId=0&materialId=slides&confId=254366).  
 
-The following packages still need to be done (PLEASE KEEP THIS UP TO DATE):  
-ASkimFilter.cc              
+The following packages still need to be done (PLEASE KEEP THIS UP TO DATE):              
 ElectronMissHit39XMaker.cc  
 L1Maker.cc                     
 PhotonMaker.cc  
