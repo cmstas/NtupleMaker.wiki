@@ -59,8 +59,7 @@ TrackIsolationMaker.cc
 EEBadRecovMaker.cc          
 HypDilepPruner.cc           
 MuToPFMuAssMaker.cc            
-TrackMaker.cc  
-ESClusterAlgo.cc            
+TrackMaker.cc         
 HypDilepVertexMaker.cc      
 MuonIsolationMaker.cc          
 EcalAnomalousEventMaker.cc  
