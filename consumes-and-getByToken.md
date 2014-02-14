@@ -63,7 +63,6 @@ TrackMaker.cc
 ESClusterAlgo.cc            
 HypDilepVertexMaker.cc      
 MuonIsolationMaker.cc          
-TrackToElAssMaker.cc  
 EcalAnomalousEventMaker.cc  
 HypGenMaker.cc              
 MuonMaker.cc                   
