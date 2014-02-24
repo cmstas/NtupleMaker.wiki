@@ -53,7 +53,6 @@ DilepGenFilter.cc
 HypDilepMaker.cc            
 MuToJetAssMaker.cc             
 TrackIsolationMaker.cc  
-EEBadRecovMaker.cc          
 HypDilepPruner.cc           
 MuToPFMuAssMaker.cc            
 TrackMaker.cc         
