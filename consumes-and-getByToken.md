@@ -32,7 +32,6 @@ MITConversionMaker.cc
 SCMaker.cc  
 CaloTowerHFMaker.cc         
 GSFTrackMaker.cc            
-MT2Utility.cc                  
 SDFilter.cc  
 CaloTowerMaker.cc           
 GenJetMaker.cc              
