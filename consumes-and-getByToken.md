@@ -91,7 +91,6 @@ WWFilter.cc
 ElToMuAssMaker.cc           
 JetFlavorMaker.cc           
 PFMETMaker.cc                  
-ZZFilter.cc  
 ElToPFElAssMaker.cc         
 JetMaker.cc                 
 PFMuToMuAssMaker.cc            
