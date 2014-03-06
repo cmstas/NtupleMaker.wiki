@@ -19,8 +19,7 @@ EventMaker.cc
 LuminosityMaker.cc             
 PixelDigiMaker.cc  
 BeamHaloMaker.cc            
-EventSelectionMaker.cc      
-MCUtilities.cc                 
+EventSelectionMaker.cc                     
 RECOErrorLogMaker.cc  
 BeamSpotMaker.cc            
 FastJetMaker.cc             
