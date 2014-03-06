@@ -1,3 +1,8 @@
+There is a branch for moving from CMSSW_7_0_0_pre12 to CMSSW_7_0_0 that should be used for work on the PFTau sequence. See [[700pre12 to 700]]. Once NtupleMaker runs in CMSSW_7_0_0 we will merge this branch into the 7_0_0_dev branch.
+
+The 7_0_0_dev branch should be used for general development and the HEAD should always run. See the instructions below.
+
+
 ## How to get started
 
 export SCRAM_ARCH=slc5_amd64_gcc481  
