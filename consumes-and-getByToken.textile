@@ -13,12 +13,7 @@ PhotonMaker.cc
 BCMaker.cc                         
 LepGenFilter.cc                
 PhotonMaker.cc_momsdiff  
-BTagMaker.cc                
-EventMaker.cc               
-LuminosityMaker.cc             
-PixelDigiMaker.cc  
-BeamHaloMaker.cc            
-EventSelectionMaker.cc                     
+BTagMaker.cc                                  
 RECOErrorLogMaker.cc  
 BeamSpotMaker.cc            
 FastJetMaker.cc             
