@@ -99,6 +99,5 @@ JetToElAssMaker.cc
 PFMuonMaker.cc   
 JetToMuAssMaker.cc          
 PFTauMaker.cc  
-ElectronMaker.cc            
-JetUtilities.cc             
+ElectronMaker.cc                         
 PUSummaryInfoMaker.cc
