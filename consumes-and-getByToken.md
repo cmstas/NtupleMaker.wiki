@@ -10,8 +10,7 @@ For more information on the new API see these [slides]
 The following packages still need to be done (PLEASE KEEP THIS UP TO DATE):              
 L1Maker.cc                     
 PhotonMaker.cc  
-BCMaker.cc                  
-EnergyDensityMaker.cc       
+BCMaker.cc                         
 LepGenFilter.cc                
 PhotonMaker.cc_momsdiff  
 BTagMaker.cc                
