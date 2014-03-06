@@ -37,8 +37,7 @@ GenJetMaker.cc
 MVAJetIdMaker.cc               
 SParmMaker.cc  
 CandToGenAssMaker.cc        
-GenMaker.cc                 
-MatchUtilities.cc              
+GenMaker.cc                              
 SecondaryVertexMaker.cc  
 ConversionMaker.cc          
 HLTMaker.cc                 
@@ -76,8 +75,7 @@ ElESIsoMaker.cc
 InterestingRecHitMaker.cc   
 PFClusterMaker.cc              
 TrkMuonFilter.cc  
-ElTkJuraIsoMaker.cc         
-IsolationUtilities.cc       
+ElTkJuraIsoMaker.cc                
 PFElToElAssMaker.cc            
 TrkToVtxAssMaker.cc      
 JPTMaker.cc                 
