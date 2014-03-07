@@ -37,10 +37,6 @@ ConversionMaker.cc
 HLTMaker.cc                 
 MetFilterMaker.cc              
 TCMETMaker.cc  
-DeltaMETMaker.cc            
-HcalNoiseSummaryMaker.cc    
-MuToElsAssMaker.cc             
-TheFilter.cc  
 DilepGenFilter.cc           
 HypDilepMaker.cc            
 MuToJetAssMaker.cc             
