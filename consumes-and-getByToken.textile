@@ -14,8 +14,7 @@ BCMaker.cc
 LepGenFilter.cc                
 PhotonMaker.cc_momsdiff  
 BTagMaker.cc                                  
-RECOErrorLogMaker.cc  
-BeamSpotMaker.cc            
+RECOErrorLogMaker.cc         
 FastJetMaker.cc             
 METMaker.cc                    
 RecoConversionMaker.cc  
