@@ -4,7 +4,7 @@ The 7_0_0_dev branch should be used for general development and the HEAD should 
 ## How to get started
 
 export SCRAM_ARCH=slc5_amd64_gcc481  
-cmsrel CMSSW_7_0_0 
+cmsrel CMSSW_7_0_0   
 cd CMSSW_7_0_0/src  
 cmsenv  
 git clone https://github.com/cmstas/NtupleMaker CMS2/NtupleMaker  
