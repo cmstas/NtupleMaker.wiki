@@ -5,3 +5,5 @@
 [[consumes and getByToken]]
 
 [[Making ntuples in CMSSW_5_3_X]]
+
+[[Making ntuples in CMSSW_7_0_0]]
