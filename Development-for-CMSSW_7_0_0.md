@@ -7,7 +7,7 @@ export SCRAM_ARCH=slc5_amd64_gcc481
 cmsrel CMSSW_7_0_0   
 cd CMSSW_7_0_0/src  
 cmsenv  
-git clone https://github.com/cmstas/NtupleMaker CMS2/NtupleMaker  
+git clone git@github.com:cmstas/NtupleMaker.git CMS2/NtupleMaker  
 cd CMS2/NtupleMaker  
 git checkout 7_0_0_dev  
 source setup/patchesToSource.sh  
