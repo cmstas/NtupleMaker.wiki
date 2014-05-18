@@ -2,7 +2,7 @@ The miniAOD_704 branch should be used for general development and the HEAD shoul
 
 ##How to get started
 
-export SCRAM_ARCH=slc5_amd64_gcc481
+export SCRAM_ARCH=slc5_amd64_gcc481  
 cmsrel CMSSW_7_0_4  
 cd CMSSW_7_0_4/src  
 cmsenv  
