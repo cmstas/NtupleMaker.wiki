@@ -1,8 +1,8 @@
 The miniAOD_704 branch should be used for general development and the HEAD should always run. See the instructions below.
 
 ##How to get started
-
-export SCRAM_ARCH=slc5_amd64_gcc481  
+On SLC5: export SCRAM_ARCH=slc5_amd64_gcc481  
+On SLC6 (uaf-4): export SCRAM_ARCH=slc6_amd64_gcc481  
 cmsrel CMSSW_7_0_4  
 cd CMSSW_7_0_4/src  
 cmsenv  
