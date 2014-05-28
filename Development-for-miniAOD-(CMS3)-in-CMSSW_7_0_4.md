@@ -17,9 +17,13 @@ This will build the latest version of the NtupleMaker development branch.
 
 ##Running
 
-To run on a test sample do:
+To make a miniAOD:   
+cd PhysicsTools/PatAlgos/test/miniAOD    
+cmsRun patTuple_mini.py   
 
-cmsRun test/Slim_MCProduction2012_NoFilter_cfg.py
+To run on a test sample do:   
+cd CMS2/NtupleMaker  
+cmsRun test/Slim_MCProduction2012_NoFilter_cfg.py   
 
 If you get "cmsRun: command not found" you need to "cmsenv" inside the release area and try again.
 
