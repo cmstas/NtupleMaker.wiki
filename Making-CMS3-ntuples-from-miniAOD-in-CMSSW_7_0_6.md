@@ -7,7 +7,6 @@ On SLC6 (uaf-4): export SCRAM_ARCH=slc6_amd64_gcc481
 cmsrel CMSSW_7_0_6  
 cd CMSSW_7_0_6/src  
 cmsenv  
-git cms-merge-topic -u jpavel:70x_taus_miniAODaccess    
 git clone git@github.com:cmstas/NtupleMaker.git CMS2/NtupleMaker  
 cd CMS2/NtupleMaker  
 git checkout miniAOD_706  
