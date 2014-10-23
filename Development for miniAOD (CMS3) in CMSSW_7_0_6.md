@@ -3,12 +3,12 @@ The miniAOD_704 branch should be used for general development and the HEAD shoul
 ##How to get started
 On SLC5: export SCRAM_ARCH=slc5_amd64_gcc481  
 On SLC6 (uaf-4): export SCRAM_ARCH=slc6_amd64_gcc481  
-cmsrel CMSSW_7_0_4  
-cd CMSSW_7_0_4/src  
+cmsrel CMSSW_7_0_6  
+cd CMSSW_7_0_6/src  
 cmsenv  
 git clone git@github.com:cmstas/NtupleMaker.git CMS2/NtupleMaker  
 cd CMS2/NtupleMaker  
-git checkout miniAOD_704  
+git checkout miniAOD_706  
 source setup/patchesToSource.sh  
 cd $CMSSW_BASE/src  
 scram b -j20  
@@ -31,4 +31,4 @@ If you get "cmsRun: command not found" you need to "cmsenv" inside the release a
 
 git add filename  
 git commit -m "your commit message"  
-git push origin miniAOD_704  
+git push origin miniAOD_706  
