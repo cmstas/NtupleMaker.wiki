@@ -4,8 +4,8 @@
 ### 13 TeV:
 [[Making Ntuples & Developing in CMSSW_7_2_0]]
 
-### Next step:
+### 8 TeV:
 [[Making ntuples in CMSSW_5_3_X]]
 
-### 8 TeV:
+### Next step:
 [[consumes and getByToken]]
