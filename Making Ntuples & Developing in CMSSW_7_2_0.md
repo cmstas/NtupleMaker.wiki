@@ -2,8 +2,8 @@ The most recent tag is used for NtupleProduction.  For development, use the 7_2_
 
 ## Auto Ntuples
 If you are making Ntuples, you should probably use the AutoTupler utility:  
-https://github.com/cag51/AutoTuple  
-That will take care of all the below automatically -- if it does not, e-mail Alex/Jason
+https://github.com/cmstas/NtupleTools/AutoTuple
+Instructions at that site. That will take care of all the below automatically -- if it does not, e-mail Alex/Jason
 
 ## Development
 If you are trying to develop, I suggest taking the setup.sh file from the AutoTupler, commenting out the first six lines and the last two lines, and running it ". setup.sh".  This will install everything properly for you, and you will be ready to develop.  
