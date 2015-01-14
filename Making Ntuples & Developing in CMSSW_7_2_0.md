@@ -6,7 +6,7 @@ https://github.com/cmstas/NtupleTools/AutoTuple
 Instructions at that site. That will take care of all the below automatically -- if it does not, e-mail Alex/Jason
 
 ## Development
-If you are trying to develop, I suggest taking the setup.sh file from the AutoTupler, commenting out the first six lines and the last two lines, and running it ". setup.sh".  This will install everything properly for you, and you will be ready to develop.  
+If you are trying to develop, I suggest taking the setup.sh file from the AutoTupler, commenting out the first six lines and the last two lines, replacing lines 8 and 9 with a string representing the tags you want to use, and running it ". setup.sh".  This will install everything properly for you, and you will be ready to develop.  
 
 ## Basic Manual Setup (for Ntuples or Development)
 export SCRAM_ARCH=slc6_amd64_gcc481  
