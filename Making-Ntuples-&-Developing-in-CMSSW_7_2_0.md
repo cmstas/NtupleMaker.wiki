@@ -1,14 +1,25 @@
-The most recent tag is used for NtupleProduction.  For development, use the 7_2_0_dev branch.  The branch and the most recent tag should be identical during nTupling.
+The most recent tag is used for NtupleProduction.  For development, make a new branch and merge it to "master" when you're sure it works.  The branch and the most recent tag should be identical during nTupling.
 
 ## Auto Ntuples
 If you are making Ntuples, you should probably use the AutoTupler utility:  
-https://github.com/cmstas/NtupleTools/AutoTuple
+https://github.com/cmstas/NtupleTools/tree/master/AutoTuple
 Instructions at that site. That will take care of all the below automatically -- if it does not, e-mail Alex/Jason
 
 ## Development
-If you are trying to develop, I suggest taking the setup.sh file from the AutoTupler, commenting out the first six lines and the last two lines, replacing lines 8 and 9 with a string representing the tags you want to use, and running it ". setup.sh".  This will install everything properly for you, and you will be ready to develop.  
+If you are trying to develop, I suggest:
+  1.  Taking the setup.sh file from the AutoTupler
+  2.  Comment out the first six lines and the last two lines
+  3.  Replace line 8, hard coding the global tag you want to use
+  4.  Replace line 9, hard coding the CMS3 tag or branch you want to develop
+  5.  ". setup.sh"
 
-## Basic Manual Setup (for Ntuples or Development)
+This will install everything properly for you.  Then you can test it by doing
+  6.  "scram b -j 20" to compile
+  7.  "cmsRun test/MCProduction2015_NoFilter_cfg.py".  This will make a CMS3 baby with <100 entries. 
+
+Then you can develop, and repeat lines 6-7 as needed.
+
+## Basic Manual Setup (for Ntuples or Development, if you don't want to use the AutoTupler for some reason)
 export SCRAM_ARCH=slc6_amd64_gcc481  
 cmsrel CMSSW_7_2_0  
 cd CMSSW_7_2_0/src  
