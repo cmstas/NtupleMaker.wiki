@@ -13,7 +13,7 @@ If you are trying to develop, I suggest:
   4.  Replace line 9, hard coding the CMS3 tag or branch you want to develop
   5.  ". setup.sh"
 
-This will install everything properly for you.  Then you can test it by doing
+ This will install everything properly for you.  Then you can test it by doing
   6.  "scram b -j 20" to compile
   7.  "cmsRun test/MCProduction2015_NoFilter_cfg.py".  This will make a CMS3 baby with <100 entries. 
 
