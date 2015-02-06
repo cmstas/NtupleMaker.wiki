@@ -12,12 +12,16 @@ If you are trying to develop, I suggest:
   3.  Replace line 8, hard coding the global tag you want to use
   4.  Replace line 9, hard coding the CMS3 tag or branch you want to develop
   5.  ". setup.sh"
+  6.  "cmsenv"
 
- This will install everything properly for you.  Then you can test it by doing
-  6.  "scram b -j 20" to compile
-  7.  "cmsRun test/MCProduction2015_NoFilter_cfg.py".  This will make a CMS3 baby with <100 entries. 
+This will install everything properly for you.  Then you can test it by doing
+  7. "scram b -j 20" to compile
+  8. "cmsRun test/MCProduction2015_NoFilter_cfg.py".  This will make a CMS3 baby with <100 entries. 
 
-Then you can develop, and repeat lines 6-7 as needed.
+Then you can develop, and repeat lines 6-7 as needed.  When you're done, push with:
+  9. git add filename.cc
+  10. git commit -m "summary of changes"
+  11. git push
 
 ## Basic Manual Setup (for Ntuples or Development, if you don't want to use the AutoTupler for some reason)
 export SCRAM_ARCH=slc6_amd64_gcc481  
@@ -35,15 +39,5 @@ scram b -j 10
 Do the "basic manual setup" above.  
 Then you can follow the instructions here:  
 http://www.t2.ucsd.edu/tastwiki/bin/view/CMS/MakingCMS3Ntuples#Setting_up_your_crab_working_dir
-
-## Development 
-To run on a test sample do:  
-cmsRun test/Slim_MCProduction2012_NoFilter_cfg.py  
-If you get "cmsRun: command not found" you need to "cmsenv" inside the release area and try again.
-
-## Pushing changes
-git add filename  
-git commit -m "your commit message"  
-git push
 
 You can find more info about using git [here](http://www.t2.ucsd.edu/tastwiki/bin/view/CMS/GitHubInstructions).
